@@ -1,0 +1,58 @@
+.serviceSection {
+  padding: 60px 20px;
+  background-color: #e8f0fd;
+  text-align: center;
+}
+
+.heading {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  width: 300px;
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.gradientCard {
+  background: linear-gradient(to right, #4436f0, #9b2cda);
+  color: white;
+}
+
+.icon {
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: #6b46c1;
+}
+
+.gradientCard .icon {
+  color: white;
+}
+
+h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+p {
+  font-size: 15px;
+  line-height: 1.6;
+}
